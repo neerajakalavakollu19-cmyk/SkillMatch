@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SkillMatch | Careers, matched to your skills</title><link rel="stylesheet" th:href="@{/style.css}"></head>
+<body class="landing">
+<header class="marketing-nav">
+ <a class="brand" href="/"><span class="mark">✳︎</span> SkillMatch</a>
+ <nav aria-label="Main navigation"><a href="#candidates">For candidates</a><a href="#recruiters">For recruiters</a></nav>
+ <div class="nav-actions"><a href="/login">Sign in</a><a class="button primary" href="/register">Get started <span aria-hidden="true">↗</span></a></div>
+</header>
+<main>
+ <section class="hero">
+  <div class="hero-copy">
+   <div class="eyebrow"><span></span> THE CAREER MATCHING PLATFORM</div>
+   <h1>Find the role<br>that <em>fits.</em></h1>
+   <p>See how your skills match real job requirements, understand what to learn next, and move through hiring with clarity.</p>
+   <div class="hero-actions"><a class="button primary" href="/register">Create your profile <span aria-hidden="true">↗</span></a><a class="button outline" href="/register?role=RECRUITER">I’m hiring</a></div>
+  </div>
+  <div class="hero-art" aria-label="Bright collaborative office" role="img">
+   <div class="image-caption"><span class="mark small">✳︎</span><div><strong>Skill gap analysis</strong><small>See which requirements you meet</small></div><span class="caption-arrow" aria-hidden="true">↗</span></div>
+  </div>
+ </section>
+ <section class="benefits" aria-label="How SkillMatch works">
+  <article id="candidates"><span class="feature-icon">◎</span><h2>Discover your fit</h2><p>Explore open roles and see exactly where your skills align.</p></article>
+  <article><span class="feature-icon">↗</span><h2>Build your next skill</h2><p>Turn gaps into practical learning goals and portfolio projects.</p></article>
+  <article id="recruiters"><span class="feature-icon">▤</span><h2>Hire with context</h2><p>Review portfolios, compare job-related criteria, and manage interviews.</p></article>
+ </section>
+</main>
+<footer class="marketing-footer"><a class="brand" href="/"><span class="mark small">✳︎</span> SkillMatch</a><a href="/login">Workspace sign in ↗</a></footer>
+</body></html>

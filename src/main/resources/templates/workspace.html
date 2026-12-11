@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Workspace | SkillMatch</title><link rel="stylesheet" th:href="@{/style.css}"><script th:src="@{/app.js}" defer></script></head>
+<body class="workspace">
+<a class="skip" href="#content">Skip to content</a>
+<aside class="sidebar" id="sidebar">
+ <a class="brand" href="/workspace"><span class="mark">✳︎</span> SkillMatch</a>
+ <div class="side-label" id="role-label">WORKSPACE</div>
+ <nav id="navigation" aria-label="Workspace navigation"></nav>
+ <div class="side-bottom"><button class="side-link" id="logout">↪ <span>Sign out</span></button></div>
+</aside>
+<div class="workarea">
+ <header class="topbar"><button id="menu" class="icon-button menu" aria-expanded="false" aria-controls="sidebar" aria-label="Toggle navigation">☰</button><span id="breadcrumb">Workspace</span><div id="identity"></div></header>
+ <main id="content" tabindex="-1"><p class="muted" role="status">Loading workspace…</p></main>
+</div>
+<dialog id="modal"></dialog><div id="toast" role="status" aria-live="polite"></div>
+<noscript>Enable JavaScript to use your workspace.</noscript>
+</body></html>

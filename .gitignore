@@ -1,0 +1,12 @@
+
+target/
+skillmatch-files/
+.env
+.env.*
+!.env.example
+.classpath
+.project
+.settings/
+*.log
+*.bak
+.DS_Store
